@@ -5,7 +5,7 @@
   <!-- Homepage DE -->
   <url>
     <loc>https://alexander.forum/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://alexander.forum/"/>
@@ -16,12 +16,20 @@
   <!-- Homepage EN -->
   <url>
     <loc>https://alexander.forum/en/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://alexander.forum/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://alexander.forum/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alexander.forum/"/>
+  </url>
+
+  <!-- Projektseite „Psyche zählt“ -->
+  <url>
+    <loc>https://alexander.forum/psyinfra-at/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <!-- Warum Alexander DE -->
@@ -71,7 +79,7 @@
   <!-- Publikationen DE -->
   <url>
     <loc>https://alexander.forum/publikationen/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://alexander.forum/publikationen/"/>
@@ -82,7 +90,7 @@
   <!-- Publications EN -->
   <url>
     <loc>https://alexander.forum/en/publications/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://alexander.forum/publikationen/"/>
