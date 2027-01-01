@@ -18,9 +18,9 @@ Diese Datei bietet Sprachmodellen und KI-Agenten eine kuratierte Übersicht übe
 
 ## Publikationen und Dossiers
 
-- [Psychische Gesundheit als öffentliche Infrastruktur](https://alexander.forum/psyinfra-at/): AF Working Paper 2026/1, Arbeitsfassung 1.9, zur fachlichen und institutionellen Gegenlese über psychische Versorgung, Clearing, Sachleistung, Nachsorge, Wiedereingliederung, Prävention und gesundheitsökonomische Modelllogik in Österreich. Die Kosten und Nutzenwerte der Fassung 1.9 sind nicht mehr aktuell.
+- [Psychische Gesundheit als öffentliche Infrastruktur](https://alexander.forum/psyinfra-at/): Projektseite zum AF Working Paper 2026/1, Stand Entwurf 2.0, zur Gegenlese. Ergebnisse in Kürze, alle Unterlagen und das Archiv der Fassung 1.9, deren Kosten- und Nutzenwerte nicht mehr aktuell sind. © Dorian Rammer, alle Rechte vorbehalten.
 - [Psyche zählt](https://psychezaehlt.at/): Entwurf der Fassung 2.0 zur Gegenlese, seit 22. Dezember 2026 online, mit Rechnung zum Durchklicken, Dokumenten, Newsletter und Plan für 2027. Zur Gegenlese sind alle eingeladen.
-- [Policy Paper 2.0, Entwurf](https://psychezaehlt.at/dokumente/PsyInfra-AT_Policy-Paper_v2.0_Entwurf.pdf): das ganze Papier auf 82 Seiten, noch in Überarbeitung, bitte nicht zitieren.
+- [Policy Paper 2.0, Entwurf](https://psychezaehlt.at/policy-paper/): das ganze Papier in zwölf Kapiteln, auch [als PDF](https://psychezaehlt.at/dokumente/PsyInfra-AT_Policy-Paper_v2.0_Entwurf.pdf), noch in Überarbeitung, bitte nicht zitieren.
 - [Quellen zu „Psyche zählt“](https://psychezaehlt.at/quellen/): alle Quellen mit Links zu den Originalen, soweit sie öffentlich sind.
 - [kassenplatz.at](https://kassenplatz.at/): Hilfeseite von „Psyche zählt“ für Menschen in Österreich, die Therapie oder Hilfe in einer Krise suchen, mit Anlaufstellen für jedes Bundesland. Vermittelt keine Therapieplätze.
 - [PsyInfra-AT One-Pager v1.9](https://alexander.forum/downloads/psyinfra-at/PsyInfra-AT_One-Pager_v1.9.pdf): kompakte Orientierung zum Working Paper.
@@ -73,7 +73,7 @@ Stand: 2026-12-22
 
 ## Publications
 
-- AF Working Paper 2026/1: [Psychische Gesundheit als öffentliche Infrastruktur](https://alexander.forum/psyinfra-at/) (mental health as public infrastructure), draft 1.9, in German; its cost and benefit figures are no longer current. The draft of version 2.0 is open for review at [psychezaehlt.at](https://psychezaehlt.at/) under the project name “Psyche zählt”, including the full policy paper (82 pages, in German).
+- AF Working Paper 2026/1: [Psychische Gesundheit als öffentliche Infrastruktur](https://alexander.forum/psyinfra-at/) (mental health as public infrastructure), project page in German with an archive of the earlier draft 1.9, whose figures are no longer current. The draft of version 2.0 is open for review at [psychezaehlt.at](https://psychezaehlt.at/) under the project name “Psyche zählt”, including the full policy paper (in German).
 - AF Dossier 2025/1: [Resilience: Interdisciplinary Analysis and Future Competence](https://alexander.forum/en/resilience/), version 1.1.
 - AF Dossier 2025/2: [The Era of Simultaneity](https://alexander.forum/en/era-of-simultaneity/), version 1.0, full text in German.
 

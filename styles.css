@@ -234,10 +234,10 @@ main.wrap{padding-top:56px;padding-bottom:72px}
   letter-spacing:0;
 }
 
-.tags > * + *::before,
-.tag-row > * + *::before,
-.pub-tags > * + *::before,
-.project-meta > * + *::before{
+.tags > *:not(:last-child)::after,
+.tag-row > *:not(:last-child)::after,
+.pub-tags > *:not(:last-child)::after,
+.project-meta > *:not(:last-child)::after{
   content:"·";
   margin:0 8px;
   color:var(--grau);
@@ -303,7 +303,8 @@ main.wrap{padding-top:56px;padding-bottom:72px}
   background:none;
 }
 
-.chapter-nav h3{margin:0 0 8px;font-size:18px}
+.chapter-nav h2,.chapter-nav h3{margin:0 0 8px;font-size:18px}
+.kasten-titel{font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.25;color:var(--navy);margin:0 0 8px}
 .chapter-nav ol{margin:0;padding-left:1.4em;columns:2;column-gap:32px;font-size:16px}
 .chapter-nav li{break-inside:avoid}
 .chapter-nav a{color:var(--tinte);text-decoration:none}
@@ -348,7 +349,7 @@ main.wrap{padding-top:56px;padding-bottom:72px}
   margin:0 0 12px;
 }
 
-.pub-meta > * + *::before{content:"·";margin:0 8px}
+.pub-meta > *:not(:last-child)::after{content:"·";margin:0 8px}
 
 .zitieren{
   margin:28px 0;
@@ -473,6 +474,7 @@ main.wrap{padding-top:56px;padding-bottom:72px}
 
 .fuss-marke img{display:block;height:64px;width:auto;margin-bottom:12px}
 .fuss-marke p{margin:0}
+.register .titel a{display:inline-block}
 
 .foot-nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-content:start}
 .foot-nav .sep{display:none}
@@ -511,7 +513,12 @@ main.wrap{padding-top:56px;padding-bottom:72px}
 
   .kopf .marke img{height:46px}
   .kopf-innen{padding-top:14px;padding-bottom:14px}
-  .hauptnav{gap:4px 18px}
+  .kopf-innen{position:relative}
+  .hauptnav{gap:4px 20px}
+  .hauptnav a{padding:5px 0}
+  .hauptnav .lang{position:absolute;right:var(--rand);top:22px}
+  .foot-nav a{padding:4px 0}
+  .chapter-nav li,.bullets li{margin-bottom:12px}
 
   main.wrap{padding-top:36px;padding-bottom:48px}
 
@@ -537,6 +544,10 @@ main.wrap{padding-top:56px;padding-bottom:72px}
   .af-consent-actions button{width:100%}
 }
 
+@media (max-width:360px){
+  h1{font-size:28px}
+  .hauptnav{gap:4px 15px}
+}
 @media print{
   .kopf,.fuss,#af-consent-banner,.skip{display:none}
   body{font-size:11pt}
