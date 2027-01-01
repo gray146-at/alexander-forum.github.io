@@ -18,14 +18,11 @@ Diese Datei bietet Sprachmodellen und KI-Agenten eine kuratierte Übersicht übe
 
 ## Publikationen und Dossiers
 
-- [Psychische Gesundheit als öffentliche Infrastruktur](https://alexander.forum/psyinfra-at/): Projektseite zum AF Working Paper 2026/1, Stand Entwurf 2.0, zur Gegenlese. Ergebnisse in Kürze, alle Unterlagen und das Archiv der Fassung 1.9, deren Kosten- und Nutzenwerte nicht mehr aktuell sind. © Dorian Rammer, alle Rechte vorbehalten.
+- [Psychische Gesundheit als öffentliche Infrastruktur](https://alexander.forum/psyinfra-at/): Projektseite zum AF Working Paper 2026/1, Stand Entwurf 2.0, zur Gegenlese. Ergebnisse in Kürze und alle Unterlagen. Der Entwurf 2.0 ersetzt die Arbeitsfassung 1.9 vom Juni 2026, deren Zahlen überholt sind. © Dorian Rammer, alle Rechte vorbehalten.
 - [Psyche zählt](https://psychezaehlt.at/): Entwurf der Fassung 2.0 zur Gegenlese, seit 22. Dezember 2026 online, mit Rechnung zum Durchklicken, Dokumenten, Newsletter und Plan für 2027. Zur Gegenlese sind alle eingeladen.
 - [Policy Paper 2.0, Entwurf](https://psychezaehlt.at/policy-paper/): das ganze Papier in zwölf Kapiteln, auch [als PDF](https://psychezaehlt.at/dokumente/PsyInfra-AT_Policy-Paper_v2.0_Entwurf.pdf), noch in Überarbeitung, bitte nicht zitieren.
 - [Quellen zu „Psyche zählt“](https://psychezaehlt.at/quellen/): alle Quellen mit Links zu den Originalen, soweit sie öffentlich sind.
 - [kassenplatz.at](https://kassenplatz.at/): Hilfeseite von „Psyche zählt“ für Menschen in Österreich, die Therapie oder Hilfe in einer Krise suchen, mit Anlaufstellen für jedes Bundesland. Vermittelt keine Therapieplätze.
-- [PsyInfra-AT One-Pager v1.9](https://alexander.forum/downloads/psyinfra-at/PsyInfra-AT_One-Pager_v1.9.pdf): kompakte Orientierung zum Working Paper.
-- [PsyInfra-AT Policy-Paper v1.9](https://alexander.forum/downloads/psyinfra-at/PsyInfra-AT_Policy-Paper_v1.9.pdf): externe Arbeitsfassung des Policy-Papers.
-- [PsyInfra-AT Appendix v1.9](https://alexander.forum/downloads/psyinfra-at/PsyInfra-AT_Appendix_Methoden_Evidenz_v1.9.pdf): Methoden- und Evidenzanhang mit Rechenlogik, Impact Matrix, Quellen und Validierungsbedarf.
 - [Resilienz – Interdisziplinäre Analyse und Zukunftskompetenz](https://alexander.forum/resilienz/): AF Dossier 2025/1, Grundlagendossier zu individueller, sozialer und systemischer Resilienz.
 - [Resilienz-Dossier als PDF](https://alexander.forum/downloads/AF_Resilienz_Grundlagendossier_PUBLIC_v1.1.pdf): PDF-Version des Resilienz-Grundlagendossiers.
 - [Die Ära der Gleichzeitigkeit](https://alexander.forum/gleichzeitigkeit/): AF Dossier 2025/2, Grundlagendossier zu Polykrise, institutioneller Belastung, Krisenverstärkung und gesellschaftlicher Transformation.
@@ -73,7 +70,7 @@ Stand: 2026-12-22
 
 ## Publications
 
-- AF Working Paper 2026/1: [Psychische Gesundheit als öffentliche Infrastruktur](https://alexander.forum/psyinfra-at/) (mental health as public infrastructure), project page in German with an archive of the earlier draft 1.9, whose figures are no longer current. The draft of version 2.0 is open for review at [psychezaehlt.at](https://psychezaehlt.at/) under the project name “Psyche zählt”, including the full policy paper (in German).
+- AF Working Paper 2026/1: [Psychische Gesundheit als öffentliche Infrastruktur](https://alexander.forum/psyinfra-at/) (mental health as public infrastructure), project page in German. The current draft 2.0 replaces the earlier draft 1.9 of June 2026, whose figures are out of date. Draft 2.0 is open for review at [psychezaehlt.at](https://psychezaehlt.at/) under the project name “Psyche zählt”, including the full policy paper (in German).
 - AF Dossier 2025/1: [Resilience: Interdisciplinary Analysis and Future Competence](https://alexander.forum/en/resilience/), version 1.1.
 - AF Dossier 2025/2: [The Era of Simultaneity](https://alexander.forum/en/era-of-simultaneity/), version 1.0, full text in German.
 

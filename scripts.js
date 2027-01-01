@@ -69,9 +69,7 @@
 
     banner.innerHTML = isEnglish ? `
       <div class="af-consent-box">
-        <p>
-          May we use Microsoft Clarity to measure how this site is used? It sets cookies. You can change this at any time under “Privacy settings”. <a href="/en/privacy/">Privacy</a>
-        </p>
+        <p>May Microsoft Clarity measure how you use this site? It sets cookies; you can change this at any time. <a href="/en/privacy/">Privacy</a></p>
         <div class="af-consent-actions">
           <button type="button" id="af-consent-accept">Allow</button>
           <button type="button" id="af-consent-decline">Decline</button>
@@ -79,9 +77,7 @@
       </div>
     ` : `
       <div class="af-consent-box">
-        <p>
-          Dürfen wir mit Microsoft Clarity messen, wie diese Seite genutzt wird? Dabei werden Cookies gesetzt. Sie können das jederzeit unter „Datenschutz-Einstellungen“ ändern. <a href="/datenschutz/">Datenschutz</a>
-        </p>
+        <p>Darf Microsoft Clarity messen, wie Sie diese Seite nutzen? Das setzt Cookies und lässt sich jederzeit ändern. <a href="/datenschutz/">Datenschutz</a></p>
         <div class="af-consent-actions">
           <button type="button" id="af-consent-accept">Zulassen</button>
           <button type="button" id="af-consent-decline">Ablehnen</button>
@@ -90,16 +86,20 @@
     `;
 
     document.body.appendChild(banner);
+    // Platz schaffen, damit das Fenster den Fuß der Seite nicht verdeckt
+    document.body.style.paddingBottom = banner.offsetHeight + 'px';
 
     document.getElementById('af-consent-accept').addEventListener('click', function() {
       setStoredConsent('granted');
       banner.remove();
+      document.body.style.paddingBottom = '';
       loadMicrosoftClarity();
     });
 
     document.getElementById('af-consent-decline').addEventListener('click', function() {
       setStoredConsent('denied');
       banner.remove();
+      document.body.style.paddingBottom = '';
       denyMicrosoftClarity();
     });
   }
