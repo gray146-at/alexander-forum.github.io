@@ -546,9 +546,12 @@ main.wrap{padding-top:56px;padding-bottom:72px}
   .af-consent-actions button{flex:1;min-height:44px}
 }
 
+/* Schmale Handys: zwei ruhige Spalten, damit kein Menüpunkt allein in einer dritten Zeile steht */
+@media (max-width:400px){
+  .hauptnav{display:grid;grid-template-columns:auto auto;grid-template-rows:repeat(3,auto);grid-auto-flow:column;justify-content:start;gap:0 36px}
+}
 @media (max-width:360px){
   h1{font-size:28px}
-  .hauptnav{gap:0 15px}
 }
 @media print{
   .kopf,.fuss,#af-consent-banner,.skip{display:none}
